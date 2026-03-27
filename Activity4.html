@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Generate Random Numbers Using While Loop in JS</title>
+</head>
+
+<body>
+    <h1>Generate Random Numbers Using While Loop in JS</h1>
+    <p id="number"></p>
+    <script>
+        var text = "";
+        var i = 0;
+        while (i < 10) {
+            var randomNumber = Math.floor(Math.random() * 100) + 1;
+            text += randomNumber + "<br>";
+            i++;
+        }
+        document.getElementById("number").innerHTML = text;
+    </script>
+</body>
+
+</html>
